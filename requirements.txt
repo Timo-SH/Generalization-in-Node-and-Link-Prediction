@@ -1,0 +1,17 @@
+loguru==0.7.2
+osqp==1.0.1
+packaging==24.2
+POT==0.9.5
+protobuf==4.25.3
+pytz==2024.2
+scipy==1.15.3
+torch==2.7.0
+torch-geometric==2.7.0
+torch_sparse==0.6.18
+torchaudio==2.7.0
+torcheval==0.0.7
+torchmetrics==1.7.1
+torchvision==0.22.0
+wheel==0.44.0
+yacs==0.1.8
+zstandard==0.23.0
